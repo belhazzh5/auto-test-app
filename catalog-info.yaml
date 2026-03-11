@@ -1,0 +1,16 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: auto-test-app
+  description: auto-test-app
+  annotations:
+    github.com/project-slug: belhazzh5/auto-test-app
+    argocd/app-name: auto-test-app
+  tags:
+    - nginx
+    - gitops
+spec:
+  type: service
+  lifecycle: production
+  owner: user:default/belhazzh5
+  system: idp-platform
